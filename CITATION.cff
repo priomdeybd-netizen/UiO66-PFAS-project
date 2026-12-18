@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite it as below."
+title: "UiO66-PFAS-project: data and code for the GFN2-xTB screening study of fluorination at a UiO-66 missing-linker defect"
+authors:
+  - family-names: Dey
+    given-names: Priom
+    orcid: "https://orcid.org/0009-0007-5722-8240"
+    affiliation: "Department of Chemistry, Shahjalal University of Science and Technology, Sylhet, Bangladesh"
+  - family-names: Talukder
+    given-names: Avro
+    orcid: "https://orcid.org/0009-0007-6996-7673"
+    affiliation: "Department of Chemistry, Shahjalal University of Science and Technology, Sylhet, Bangladesh"
+  - family-names: Roy
+    given-names: Yuvraj
+    affiliation: "Department of Chemistry, Shahjalal University of Science and Technology, Sylhet, Bangladesh"
+doi: 10.5281/zenodo.25276910
+license: MIT
+repository-code: "https://github.com/priomdeybd-netizen/UiO66-PFAS-project"
